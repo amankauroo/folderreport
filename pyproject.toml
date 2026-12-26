@@ -4,9 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "folderreport"
-version = "0.1.2"
+version = "0.1.3"
 description = "Print a folder hierarchy with totals and the largest file."
 readme = "readme.md"
+license = "MIT"
 requires-python = ">=3.9"
 
 [tool.setuptools]
